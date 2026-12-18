@@ -1,7 +1,7 @@
 package curso_java.estrutura_sequencial;
 
 /* Faça um programa para ler o valor do raio de um círculo, e depois mostrar o valor da área deste círculo com quatro
- * casas decimais conforme exemplos.
+ * casas decimais.
  *
  * Fórmula da área: area = π . raio2
  * Considere o valor de π = 3.14159
